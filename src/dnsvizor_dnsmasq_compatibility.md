@@ -1,6 +1,6 @@
 # Dnsmasq Compatibility Guide
 
-DNSvizor tries to parse `dnsmasq` style configuration files and arguments. However, not all options are fully implemented. This section details which options are safe to use. If you use Dnsmasq and are missing any options in DNSvizor please [reach out to us][https://robur.coop/Contact].
+DNSvizor tries to parse `dnsmasq` style configuration files and arguments. However, not all options are fully implemented. This section details which options are safe to use. If you use Dnsmasq and are missing any options in DNSvizor please [reach out to us](https://robur.coop/Contact).
 
 ## Supported Options
 These options are fully implemented and affect the unikernel's behavior:

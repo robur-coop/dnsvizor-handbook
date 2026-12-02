@@ -9,7 +9,7 @@ All options with a description can be listed by running DNSvizor with `--help` a
 Note that you still need to pass a network device to `solo5-hvt`: `solo5-hvt --net:service=tapX -- dnsvizor.hvt --help`.
 
 ## MirageOS options
-These options relate to [MirageOS][https://mirageos.org], the library operating system used to build DNSvizor.
+These options relate to [MirageOS](https://mirageos.org), the library operating system used to build DNSvizor.
 
 ### Network Options
 These flags configure the underlying network interface and IP stack.
